@@ -1,4 +1,6 @@
 #include "vey/tools.h"
+#include "intent.hpp"
+#include <optional>
 #include <locale>
 #include <nlohmann/json.hpp>
 #include <sstream>
@@ -607,6 +609,8 @@ J select_tools(const J &j) {
     const auto &tools = list(j, "tools", 4096);
     const size_t limit = bounded(j, "limit", 8, 0, 256);
     const auto fill = j.value("fill", false);
+    std::optional<vey_tools_detail::BuiltinIntents> intent;
+    if (j.value("builtin_intents", false)) intent.emplace(query);
     struct Entry {
         size_t index;
         S name;
@@ -643,6 +647,7 @@ J select_tools(const J &j) {
                 if (k.empty()) continue;
                 if (q.count(k) || (k.size() >= 3 && query.find(k) != S::npos)) score += 6;
             }
+            if (intent && source.empty()) score = intent->score(name, score);
             if (!seen.emplace(source, name).second) reject("duplicate", "Duplicate tool definition");
             const auto key =
                 unique_name(safe_name(source.empty() ? name : source + "__" + name), used, next);

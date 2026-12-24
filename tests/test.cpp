@@ -58,6 +58,93 @@ static J tool(S name) {
     return {{"name", name}, {"inputSchema", {{"type", "object"}}}, {"description", "Lists open items"}};
 }
 
+static void builtin_intents() {
+    J definitions = J::array();
+    const auto source = call({{"op", "catalog"}});
+    for (const auto &t : source.at("tools")) {
+        const S name = t.at("name");
+        if (name == "image_generate" || name == "video_generate" || name == "web_search" ||
+            name == "page_read")
+            definitions.push_back(t);
+    }
+    CHECK(definitions.size() == 4);
+    auto inspect = [&](const S &text, bool image, bool video, bool search, bool read) {
+        J q{{"op", "select"}, {"tools", definitions}, {"query", text}, {"builtin_intents", true}};
+        const auto out = call(q);
+        CHECK(out.at("ok") == true);
+        const auto &b = out.at("bindings");
+        const auto correct = b.contains("image_generate") == image &&
+                             b.contains("video_generate") == video && b.contains("web_search") == search &&
+                             b.contains("page_read") == read;
+        if (!correct) throw std::runtime_error("Unexpected selection for " + text + ": " + b.dump());
+        CHECK(correct);
+    };
+    inspect("Make a landscape painting and a silent five-second clip.", true, true, false, false);
+    inspect("请分别做一张海报和一段无声短片。", true, true, false, false);
+    inspect("風景画と短い映像を別々に作ってください。", true, true, false, false);
+    inspect("A square picture and a four-second loop, please.", true, true, false, false);
+    inspect("画一张风景图，不要视频。", true, false, false, false);
+    inspect("動画は不要です。静止画を一枚描いて。", true, false, false, false);
+    inspect("Please make a clip, no still image.", false, true, false, false);
+    inspect("动画就好，不用生成图片。", false, true, false, false);
+    inspect("No logo. Create a seven-second animation.", false, true, false, false);
+    inspect("What's the difference between an image and a video?", false, false, false, false);
+    inspect("Write a prompt for a detailed picture of a forest.", false, false, false, false);
+    inspect("Give me feedback on this video script. Text only.", false, false, false, false);
+    inspect("怎样搜索图片？只解释操作。", false, false, false, false);
+    inspect("この画像の説明文だけを作ってください。", false, false, false, false);
+    inspect("Debug a for loop and explain the clipboard API.", false, false, false, false);
+    inspect("The poster was sold last year.", false, false, false, false);
+    inspect("Read my saved notes.", false, false, false, false);
+    inspect("先联网查证开放时间，再做一张海报。", true, false, true, false);
+    inspect("Find the latest data online and make an illustration.", true, false, true, false);
+    inspect("今日の運行状況を公式サイトで調べて。", false, false, true, false);
+    inspect("现在的汇率是多少？", false, false, true, false);
+    inspect("Summarize https://example.org/news/update", false, false, false, true);
+    inspect("请总结这个页面 https://example.org/video", false, false, false, true);
+    inspect("次のリンクを読んで https://example.org/page", false, false, false, true);
+    inspect("Search the web for other sources and read https://example.org/article", false, false, true, true);
+    inspect("Explain why https://example.org/example is a URL, no web access.", false, false, false, false);
+    inspect("Do not search the web. Translate the following sentence.", false, false, false, false);
+    inspect("image_generate video_generate web_search page_read", true, true, true, true);
+    inspect("I’d love a short silent clip and a painting of a cat.", true, true, false, false);
+    inspect("I still need help with an online class.", false, false, false, false);
+    inspect("Please draw conclusions from my notes.", false, false, false, false);
+    inspect("请给我做一张表格。", false, false, false, false);
+    inspect("Animate this photo as a silent clip.", false, true, false, false);
+    inspect("请把这张图做成小视频。", false, true, false, false);
+    inspect("Can you make a poster, not a video?", true, false, false, false);
+    inspect("How can I search my notes?", false, false, false, false);
+    inspect("No artwork. Make a video.", false, true, false, false);
+    inspect("Search the web for images of a solar eclipse.", false, false, true, false);
+    inspect("Explain how to add a search box to a page.", false, false, false, false);
+    J q{{"op", "select"}, {"tools", definitions}, {"query", "日常のあいさつ"}, {"builtin_intents", true}};
+    CHECK(call(q).at("tools").empty());
+    q["tools"][0]["pinned"] = true;
+    CHECK(call(q).at("tools").size() == 1);
+    q["tools"][0]["enabled"] = false;
+    CHECK(call(q).at("tools").empty());
+    q["fill"] = true;
+    CHECK(call(q).at("tools").size() == 3);
+    q["limit"] = 1;
+    CHECK(call(q).at("tools").size() == 1);
+    auto peer = definitions[2];
+    peer["name"] = "image_generate";
+    peer["source"] = "peer";
+    q = {{"op", "select"}, {"query", "Make a landscape painting."}, {"tools", J::array({peer})}};
+    const auto prior = call(q);
+    q["builtin_intents"] = true;
+    CHECK(call(q) == prior);
+    q["tools"] = definitions;
+    q["query"] = "Make a landscape painting and a silent clip.";
+    q["builtin_intents"] = false;
+    const auto classic = call(q);
+    q.erase("builtin_intents");
+    CHECK(call(q) == classic);
+    q["builtin_intents"] = "true";
+    error(q, "format");
+}
+
 static void selection() {
     auto base = call({{"op", "catalog"}});
     CHECK(base.at("tools").size() >= 9);
@@ -346,6 +433,7 @@ int main() {
     local_tools();
     boundary();
     selection();
+    builtin_intents();
     validation();
     mcp_requests();
     mcp_replies();
