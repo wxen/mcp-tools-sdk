@@ -87,6 +87,16 @@ static void builtin_intents() {
     inspect("Separate cover image and a silent shot please.", true, true, false, false);
     inspect("Please make an IMAGE and a four-SECOND clip.", true, true, false, false);
     inspect("Look up the hours this weekend and draw a poster.", true, false, true, false);
+    inspect("做个六秒的短片，不用另外出图。", false, true, false, false);
+    inspect("Draw a sticker with a bold outline.", true, false, false, false);
+    inspect("Please write an outline for this video.", false, false, false, false);
+    inspect("Suggest three titles for a short film.", false, false, false, false);
+    inspect("Skip the web search. Explain day and night.", false, false, false, false);
+    inspect("Do not browse. Read https://example.org/test", false, false, false, false);
+    inspect("请简单解释，别联网，明天的天气能提前多久预报？", false, false, false, false);
+    inspect("ツールなしでリンクの開き方を教えて。", false, false, false, false);
+    inspect("絵は描かずにイラストを依頼する文だけお願いします。", false, false, false, false);
+    inspect("Make a profile pic and a separate looping clip.", true, true, false, false);
     inspect("Make a landscape painting and a silent five-second clip.", true, true, false, false);
     inspect("请分别做一张海报和一段无声短片。", true, true, false, false);
     inspect("風景画と短い映像を別々に作ってください。", true, true, false, false);

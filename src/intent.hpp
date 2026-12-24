@@ -75,15 +75,20 @@ struct BuiltinIntents {
         s.resize(length);
         auto has = [&](Group words) { return any(s, words); };
 
+        if (has({"no tools", "without any tools", "do not use tools", "don't use tools",
+                 "不用任何工具", "不要用工具", "不调用工具", "ツールは使わず", "ツールなし"}))
+            return;
         // Prefer the requested action over the subject being discussed.
         const bool offline = has({
+            "skip the web", "skip web", "do not go on the web", "no lookup needed",
+            "without looking", "without an internet", "no need to look", "from memory", "no need to browse",
             "no web", "no browsing", "without browsing", "offline only", "do not search",
             "don't search", "do not browse", "don't browse", "without searching", "no internet",
             "no lookup", "no online", "no external", "do not look up", "don't look up",
             "no need to search", "don't go online", "don’t search", "do not go online",
             "no links needed", "without going online", "please stay offline", "skip searching",
             "do not visit", "do not open",
-            "不要联网", "不必联网", "不联网", "无需联网", "不要搜索",
+            "别查网页", "不要联网", "不必联网", "不联网", "无需联网", "不要搜索",
             "不要上网", "不用上网", "不要访问", "禁止联网", "不许联网",
             "别联网", "不用搜索", "别上网", "别搜", "不查资料", "只看本地",
             "仅用本地", "検索不要", "不用查", "不要查", "不查网", "仅根据",
@@ -207,7 +212,11 @@ struct BuiltinIntents {
             "翻译", "翻成", "改写成", "润色这", "翻訳",
             "訳して", "言い換え", "書き換え"});
         if (rewriting && !online && !read && !link) return;
-        if (!offline && !search_help) {
+        const bool terminology = has({"search engine", "web browser", "web crawler", "vs",
+            "what is the difference", "what's the difference", "mean by", "without looking it up",
+            "搜索引擎是什么", "浏览器是什么", "是什么意思", "搜索入口", "检索按钮", "搜索按钮",
+            "リンクをコピー", "リンクの貼り方", "どう違う", "という意味", "検索の意味"});
+        if (!offline && !search_help && !(terminology && !link)) {
             page = link || read || has({"page_read"});
             web = has({"web_search"}) || ((!local || online) && (lookup || online));
             // A supplied URL alone needs a reader. Do not turn a recency word in
@@ -245,7 +254,7 @@ struct BuiltinIntents {
             "text only", "just text", "just the wording", "in words only", "prompt only",
             "image prompt", "video prompt", "draft a brief", "only text", "only words",
             "just write", "write a description", "rewrite", "describe", "write a caption",
-            "outline", "storyboard", "copy for", "critique", "no images or video", "how do i",
+            "write an outline", "outline a plan", "draft an outline", "storyboard", "copy for", "critique", "no images or video", "how do i",
             "how to", "explain", "what is", "what's the difference", "why does",
             "image recognition", "draw conclusions", "draw a conclusion", "image processing",
             "image size", "video codec", "video compression", "compress a video", "video script",
@@ -274,7 +283,16 @@ struct BuiltinIntents {
             "どういう", "直して", "文章を", "言葉で", "書き直",
             "キャプション", "説明して", "言い換え", "セリフ", "ナレーション",
             "文だけ", "案だけ", "アイデア"});
-        if (text_only || rewriting) return;
+        const bool writing = has({
+            "suggest titles", "titles for", "titles to", "a title for", "find a title", "suggest a name",
+            "come up with", "brainstorm", "just a caption", "caption this", "a description for",
+            "no need to make", "no need to generate", "no need to create", "do not render",
+            "no generation", "describe how", "image description", "as a prompt", "write only",
+            "起名", "取名", "写标题", "配标题", "想个标题", "列出思路", "不出图", "请别制作",
+            "不实际制作", "不需要制作", "自己拍", "拟个", "帮我拟", "不要实际", "请勿生成",
+            "描かず", "描かない", "作らず", "生成せず", "制作せず", "下書き", "タイトルを",
+            "依頼文", "文面", "手紙を", "提案して", "だけ考えて", "文字で", "説明だけ"});
+        if (text_only || rewriting || writing) return;
 
         bool still = has({
             "image", "images", "picture", "pictures", "illustration", "poster", "painting",
@@ -356,7 +374,15 @@ struct BuiltinIntents {
             "見たい", "用意し", "依頼し"});
         // A source photo used to make a clip does not imply that the user
         // also requested a new standalone picture.
-        if (drawing && !motion) still = true;
+        const bool separate = has({
+            "separate", "independent", "as well", "also", "and a", "and an", "and one", "two files",
+            "另做", "另外", "再给", "各一", "再来", "分别", "两份", "也要", "分开",
+            "別々", "別ファイル", "それぞれ", "両方", "もう一つ", "それと"});
+        if (drawing && (!motion || separate)) still = true;
+        if (has({"profile pic", "a pic", "a print", "profile picture", "a badge", "key art",
+                 "flat design", "a graphic", "a postcard", "头像图", "印刷版", "宣传照",
+                 "アイコン用", "表紙用", "一枚ものの絵"}))
+            still = true;
         if (has({
             "make it move", "animate this", "animate the", "animate my", "animate a",
             "这张图做成", "把图片变成",
@@ -371,6 +397,9 @@ struct BuiltinIntents {
             motion = false;
         }
         const bool no_still = has({
+            "no additional picture", "no extra image", "without a separate image",
+            "不用另外出图", "不必另外出图", "不另出图", "不用另画", "不另画", "不用单独出图",
+            "no need for a picture", "no need for an image", "not a photograph",
             "no still", "no artwork", "no image", "without an image", "no picture", "no poster",
             "no photo", "no illustration", "no thumbnail", "no separate still",
             "do not make an image", "don't make an image", "not a poster", "no cover",
@@ -391,7 +420,8 @@ struct BuiltinIntents {
             "画像は要ら", "静止画は要ら", "写真は不要", "絵は作ら"});
         const bool no_motion =
             has({
-                "no video", "no animation", "no clip", "without video", "without animation",
+                "not a moving", "no need for video", "no need for a clip", "no need for animation",
+            "no video", "no animation", "no clip", "without video", "without animation",
                 "not a video", "not a clip", "skip the animation", "skip the video", "not animated",
                 "still only", "image only", "only a still", "just a still", "no motion",
                 "no moving", "no film", "no animated", "no movies", "without moving",
