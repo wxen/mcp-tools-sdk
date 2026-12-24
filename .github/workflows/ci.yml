@@ -23,11 +23,8 @@ jobs:
       matrix:
         include:
           - os: ubuntu-24.04
-            generator: Unix Makefiles
-          - os: macos-26
-            generator: Unix Makefiles
+          - os: macos-26-intel
           - os: windows-2025
-            generator: Visual Studio 17 2022
 
     steps:
       - name: Check out this revision
@@ -49,7 +46,7 @@ jobs:
 
       - name: Configure the SDK
         run: >-
-          cmake -S . -B build -G "${{ matrix.generator }}"
+          cmake -S . -B build
           -DCMAKE_BUILD_TYPE=Release
           -DBUILD_TESTING=ON
           "-DVEY_JSON_INCLUDE_DIR:PATH=${{ runner.temp }}/sdk-json"
@@ -99,7 +96,7 @@ jobs:
       - name: Configure C consumer
         run: >-
           cmake -S "${{ runner.temp }}/consumer" -B consumer-build
-          -G "${{ matrix.generator }}" -DCMAKE_BUILD_TYPE=Release
+          -DCMAKE_BUILD_TYPE=Release
           "-DVEY_JSON_INCLUDE_DIR:PATH=${{ runner.temp }}/sdk-json"
 
       - name: Compile and link C consumer
