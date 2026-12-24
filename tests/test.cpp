@@ -79,6 +79,14 @@ static void builtin_intents() {
         if (!correct) throw std::runtime_error("Unexpected selection for " + text + ": " + b.dump());
         CHECK(correct);
     };
+    inspect("请读取 https://example.org/copy 后翻成日语。", false, false, false, true);
+    inspect("把‘查一下’翻成日语。", false, false, false, false);
+    inspect("Do not open https://example.org/poster.", false, false, false, false);
+    inspect("Give me search phrases for finding old posters.", false, false, false, false);
+    inspect("描いたような絵にしてほしい。", true, false, false, false);
+    inspect("Separate cover image and a silent shot please.", true, true, false, false);
+    inspect("Please make an IMAGE and a four-SECOND clip.", true, true, false, false);
+    inspect("Look up the hours this weekend and draw a poster.", true, false, true, false);
     inspect("Make a landscape painting and a silent five-second clip.", true, true, false, false);
     inspect("请分别做一张海报和一段无声短片。", true, true, false, false);
     inspect("風景画と短い映像を別々に作ってください。", true, true, false, false);
