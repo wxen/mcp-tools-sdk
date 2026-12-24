@@ -74,8 +74,8 @@ static void builtin_intents() {
         CHECK(out.at("ok") == true);
         const auto &b = out.at("bindings");
         const auto correct = b.contains("image_generate") == image &&
-                             b.contains("video_generate") == video && b.contains("web_search") == search &&
-                             b.contains("page_read") == read;
+                             b.contains("video_generate") == video &&
+                             b.contains("web_search") == search && b.contains("page_read") == read;
         if (!correct) throw std::runtime_error("Unexpected selection for " + text + ": " + b.dump());
         CHECK(correct);
     };
@@ -87,6 +87,7 @@ static void builtin_intents() {
     inspect("動画は不要です。静止画を一枚描いて。", true, false, false, false);
     inspect("Please make a clip, no still image.", false, true, false, false);
     inspect("动画就好，不用生成图片。", false, true, false, false);
+    inspect("Create a picture with no logo.", true, false, false, false);
     inspect("No logo. Create a seven-second animation.", false, true, false, false);
     inspect("What's the difference between an image and a video?", false, false, false, false);
     inspect("Write a prompt for a detailed picture of a forest.", false, false, false, false);
@@ -103,8 +104,10 @@ static void builtin_intents() {
     inspect("Summarize https://example.org/news/update", false, false, false, true);
     inspect("请总结这个页面 https://example.org/video", false, false, false, true);
     inspect("次のリンクを読んで https://example.org/page", false, false, false, true);
-    inspect("Search the web for other sources and read https://example.org/article", false, false, true, true);
-    inspect("Explain why https://example.org/example is a URL, no web access.", false, false, false, false);
+    inspect("Search the web for other sources and read https://example.org/article", false, false, true,
+            true);
+    inspect("Explain why https://example.org/example is a URL, no web access.", false, false, false,
+            false);
     inspect("Do not search the web. Translate the following sentence.", false, false, false, false);
     inspect("image_generate video_generate web_search page_read", true, true, true, true);
     inspect("I’d love a short silent clip and a painting of a cat.", true, true, false, false);
@@ -118,7 +121,10 @@ static void builtin_intents() {
     inspect("No artwork. Make a video.", false, true, false, false);
     inspect("Search the web for images of a solar eclipse.", false, false, true, false);
     inspect("Explain how to add a search box to a page.", false, false, false, false);
-    J q{{"op", "select"}, {"tools", definitions}, {"query", "日常のあいさつ"}, {"builtin_intents", true}};
+    J q{{"op", "select"},
+        {"tools", definitions},
+        {"query", "日常のあいさつ"},
+        {"builtin_intents", true}};
     CHECK(call(q).at("tools").empty());
     q["tools"][0]["pinned"] = true;
     CHECK(call(q).at("tools").size() == 1);

@@ -288,7 +288,7 @@ J rpc(const J &j) {
     J params = j.value("params", J::object());
     if (!params.is_object()) reject("params", "Expected an object");
     J headers{{"Accept", "application/json, text/event-stream"}, {"Content-Type", "application/json"}};
-    const J client{{"name", "vey"}, {"version", "1.0.1"}};
+    const J client{{"name", "vey"}, {"version", "1.1.0"}};
     if (init)
         params = {{"clientInfo", client}, {"protocolVersion", version}, {"capabilities", J::object()}};
     if (method == "tools/list" && params.contains("cursor") && !params["cursor"].is_string())
