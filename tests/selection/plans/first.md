@@ -1,0 +1,5 @@
+# First local selection test
+
+Evaluate all 54 previously unread questions in their original order. Use the four configured built-in names image_generate, video_generate, web_search and page_read. Compare Vey 1.4.0 at mcp-tools-sdk 7cea153047ce7649bb5df5d05473248110bae786 to the locally frozen new selector under identical catalogs. The new selector was developed with unit tests and the previous fictional media task set only. Do not send the holdout to any model or external service for this test.
+
+The primary endpoint is the exact set of offered tools. A successful first candidate improves that count, does not reduce exact per-language coverage or paired media coverage, and does not increase extraneous offers for text-only controls. Also report total missed and extra offers, per-tool counts and the unchanged default path, with no post hoc exclusions. Report all errors. Changes made in response to these cases require an independent follow-up. This test measures selection only. It cannot establish a call, user approval, downstream operation or response quality.

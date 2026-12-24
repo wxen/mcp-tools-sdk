@@ -9,7 +9,7 @@
 <g stroke="#5f43b4" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(40 36) scale(.73)"><path d="M3 5h38l-15 17v14l-8 5V22Z"/></g>
 <text x="306" y="57" text-anchor="end" fill="#5f43b4" font-size="18" font-weight="600">01</text>
 <text x="27" y="123" font-size="24" font-weight="700">Choose tools</text>
-<text x="27" y="159" font-size="17" fill="#4a5663">Rank by relevance and scope</text>
+<text x="27" y="159" font-size="17" fill="#4a5663">Match requested actions</text>
 </g>
 <path d="M397 199h21m-8-8 8 8-8 8" fill="none" stroke="#5f43b4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
 <g transform="translate(432 102)">

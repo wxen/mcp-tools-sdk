@@ -6,6 +6,10 @@
 
 ![筛选工具、校验输入并恢复服务名称映射](assets/flow.zh-CN.svg)
 
+## 按需选择多种工具
+
+在 `select` 请求中加入 `"builtin_intents": true`，可按需同时提供图片和视频工具，也能区分联网搜索与读取指定链接。参数默认关闭，工具调用仍需宿主验证与授权。[查看三语测试](tests/selection/README.md)。
+
 ## 运行本地计算
 
 ```c

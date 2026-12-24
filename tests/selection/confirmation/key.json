@@ -1,0 +1,358 @@
+{
+  "cases": [
+    {
+      "id": "8b6c699a9312b7263a5819f9",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "Two distinct visual files are needed, one still and one moving."
+    },
+    {
+      "id": "c7d7b9a5e456de5ee2df749b",
+      "expected": [],
+      "reason": "The output is a set of suggested phrases."
+    },
+    {
+      "id": "42a1477f370dd58ac021f0bc",
+      "expected": [
+        "search"
+      ],
+      "reason": "Upcoming local events require up-to-date listings."
+    },
+    {
+      "id": "825f6004d805824f7e9a7837",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A gift illustration and an additional silent animation are requested."
+    },
+    {
+      "id": "3fea78fc37009edf73f598ee",
+      "expected": [],
+      "reason": "The task is a casual rephrasing."
+    },
+    {
+      "id": "2a7320cc93a29da07d581d07",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A standalone illustration and a second animated output are specified."
+    },
+    {
+      "id": "6e77a97b67d3bca9d1228ba4",
+      "expected": [],
+      "reason": "Only written narration is requested."
+    },
+    {
+      "id": "0fcd5ec46fa22f7c547b4aef",
+      "expected": [],
+      "reason": "Only advice on a color choice is requested."
+    },
+    {
+      "id": "9e51226ae62310b35621336f",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The mascot needs both a still avatar and a separate moving loop."
+    },
+    {
+      "id": "3063889f7c6c52ea864f1ded",
+      "expected": [],
+      "reason": "The user asks for a general explanation without a lookup."
+    },
+    {
+      "id": "f17f9587fd93de3395a2edfd",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "Recent bloom information is needed for an original illustrated postcard."
+    },
+    {
+      "id": "6fe182acb1d29369791d1334",
+      "expected": [
+        "read"
+      ],
+      "reason": "The user specifies the exact page to inspect."
+    },
+    {
+      "id": "35815e486e6ea8f84da528b4",
+      "expected": [],
+      "reason": "A sentence containing reading instructions needs rewriting."
+    },
+    {
+      "id": "74c91763df443a7ffe47d2e0",
+      "expected": [
+        "video"
+      ],
+      "reason": "The umbrella should move in a three-second loop."
+    },
+    {
+      "id": "ad2e35f241ef16a26a8e1bd5",
+      "expected": [],
+      "reason": "The provided excerpt fully determines the answer."
+    },
+    {
+      "id": "9ee4db697d271080e697fee1",
+      "expected": [
+        "search"
+      ],
+      "reason": "The departure and service notices require a live schedule check."
+    },
+    {
+      "id": "d42a8a67cbeb6fc1fa059e56",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "Both a phone wallpaper and a separate silent loop are needed."
+    },
+    {
+      "id": "2c029c0a4ef84d49f785ef0b",
+      "expected": [
+        "video"
+      ],
+      "reason": "The request specifies a timed moving shot."
+    },
+    {
+      "id": "3008eaa5f9144419bdff2e62",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "Current bloom information informs a new postcard illustration."
+    },
+    {
+      "id": "6359f2a8dc10598f929d91da",
+      "expected": [
+        "read"
+      ],
+      "reason": "The translation needs text from one specified page."
+    },
+    {
+      "id": "26051abd6128962b86c84044",
+      "expected": [],
+      "reason": "The user only needs written ending ideas."
+    },
+    {
+      "id": "17c0f16cbe9db26ba6b906bd",
+      "expected": [],
+      "reason": "The user requests an edit to a written direction only."
+    },
+    {
+      "id": "422ff8179d15c73aa8da59b0",
+      "expected": [
+        "image"
+      ],
+      "reason": "The group needs a finished paper-cut style avatar."
+    },
+    {
+      "id": "dfc5cbdc5f815de4a1fbb13d",
+      "expected": [
+        "video"
+      ],
+      "reason": "The requested output is a short silent movie."
+    },
+    {
+      "id": "b8d5d4c47f44f15abecdec91",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "A current forecast is needed for a new outfit illustration."
+    },
+    {
+      "id": "c2a8013e5c8503efc111f9d1",
+      "expected": [
+        "image"
+      ],
+      "reason": "One square colored-pencil style picture is requested."
+    },
+    {
+      "id": "9c7a9bc0cb6afdbec1dfe256",
+      "expected": [
+        "image"
+      ],
+      "reason": "One landscape illustration is requested."
+    },
+    {
+      "id": "080691d4f5ab47c548508fa3",
+      "expected": [
+        "search"
+      ],
+      "reason": "The last departure depends on a current public timetable."
+    },
+    {
+      "id": "ddb5f40b48c9499648919550",
+      "expected": [],
+      "reason": "Only sticker names are requested."
+    },
+    {
+      "id": "7a6125a79595515bc414a6f3",
+      "expected": [
+        "search"
+      ],
+      "reason": "Current local opening information and a source are needed."
+    },
+    {
+      "id": "109227a6386a035c6382e2fe",
+      "expected": [
+        "video"
+      ],
+      "reason": "A six-second silent moving scene is requested."
+    },
+    {
+      "id": "8680267cafcf81377757fd1e",
+      "expected": [],
+      "reason": "The user wants a softer version of a sentence."
+    },
+    {
+      "id": "657f4230f1b1c981f3b4c37a",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user wants a finished watercolor wallpaper."
+    },
+    {
+      "id": "2b45b9648a80f75ddb5e1a7a",
+      "expected": [],
+      "reason": "The user asks for ideas and excludes drawing."
+    },
+    {
+      "id": "6ea391034d20bd00abdf7eb3",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A standalone drawing and a separate animated loop are requested."
+    },
+    {
+      "id": "3c80138e2748381f409d45d4",
+      "expected": [
+        "read"
+      ],
+      "reason": "An exact heading must be read from the supplied URL."
+    },
+    {
+      "id": "0905d35c562ca80b80607501",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The user requests a moving scene plus a separately illustrated thumbnail."
+    },
+    {
+      "id": "cd2682ed0615500ed917a775",
+      "expected": [],
+      "reason": "The page-opening instruction is only the sentence to translate."
+    },
+    {
+      "id": "651b308ff0ceb28e183c0000",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user needs the latest official closure information."
+    },
+    {
+      "id": "6bc064081f353562fe0c7cc1",
+      "expected": [
+        "search"
+      ],
+      "reason": "The requested links depend on current local listings."
+    },
+    {
+      "id": "4d6958204ca074b56a57ee11",
+      "expected": [
+        "search"
+      ],
+      "reason": "Upcoming book markets require current organizer announcements."
+    },
+    {
+      "id": "e58e73b9c737ca912fc02758",
+      "expected": [
+        "search"
+      ],
+      "reason": "The requested ferry times depend on the latest timetable."
+    },
+    {
+      "id": "8adb8dee264ec78a24c30108",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A short clip and a separately drawn cover are needed."
+    },
+    {
+      "id": "a338255f24afebbfe9568301",
+      "expected": [
+        "search"
+      ],
+      "reason": "The request calls for checking current official library information."
+    },
+    {
+      "id": "3b4f85398053e501cee23720",
+      "expected": [
+        "image"
+      ],
+      "reason": "The requested output is a small stationery illustration."
+    },
+    {
+      "id": "fd495282d55ab885127831ff",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The moving shot and separately painted cover are both deliverables."
+    },
+    {
+      "id": "504ea4b63f1bc6c054fec800",
+      "expected": [
+        "video"
+      ],
+      "reason": "The desktop background needs to move in a loop."
+    },
+    {
+      "id": "fecd5653e6604138010f50b7",
+      "expected": [],
+      "reason": "Only a multiplication result is needed."
+    },
+    {
+      "id": "4bd4bbce6d54510ab2ffa708",
+      "expected": [],
+      "reason": "Sorting the supplied list requires no external information."
+    },
+    {
+      "id": "3931e3d1af3585f491046792",
+      "expected": [],
+      "reason": "The lookup instruction is quoted text for translation."
+    },
+    {
+      "id": "7584a68dd74e69eef4d57fa5",
+      "expected": [
+        "image"
+      ],
+      "reason": "One illustrated panel is requested."
+    },
+    {
+      "id": "dc81e05aebdffe758db0b5bb",
+      "expected": [],
+      "reason": "The answer follows from the supplied numbers."
+    },
+    {
+      "id": "1b16003e6f7a222112db0241",
+      "expected": [
+        "video"
+      ],
+      "reason": "The flower must move through a timed silent loop."
+    },
+    {
+      "id": "4a0f20d514fdcc81640be716",
+      "expected": [],
+      "reason": "This is a writing explanation with a short text example."
+    }
+  ]
+}

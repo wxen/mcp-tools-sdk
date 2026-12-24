@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "id": "46e1a8c69c54dd7f698e",
+      "language": "en",
+      "question": "Could you search the web for a beginner’s guide to identifying cloud types from a meteorological society? Send me the source."
+    },
+    {
+      "id": "a2bb8846a8782f528fe1",
+      "language": "zh",
+      "question": "做个 6 秒的无声小视频吧，冰块掉进柠檬水里，镜头别动。不用另外出图。"
+    },
+    {
+      "id": "83a848cac823b232c4f2",
+      "language": "zh",
+      "question": "想要两份小刺猬过冬的素材。一张是它窝在栗子壳里的插画，另一份是它往窝里拖叶子的 5 秒无声动画。帮我都做出来吧。"
+    },
+    {
+      "id": "18c79282553c7d8f1d31",
+      "language": "ja",
+      "question": "ネットで探してほしいんだけど、日本の古い星図を無料で閲覧できる図書館のサイトってある？ リンクもお願い。"
+    },
+    {
+      "id": "2eab0dd4d7af98574968",
+      "language": "zh",
+      "question": "给我做张横版的海上灯塔夜景，再单独做一小段同一座灯塔的静音视频，灯光要扫过海面。"
+    },
+    {
+      "id": "5dd83ca9cfbb3fe1b0ca",
+      "language": "ja",
+      "question": "検索も画像生成もせずに、架空の島にまつわる短い言い伝えを書いてくれる？"
+    },
+    {
+      "id": "baa4dc2fb5cbe681037b",
+      "language": "ja",
+      "question": "苔の種類を見分けるコツが載っている大学の公開資料をウェブで調べて、二つほど紹介してくれる？"
+    },
+    {
+      "id": "951610955b982445d7b3",
+      "language": "en",
+      "question": "Which temporary ceramics exhibitions are running in Lisbon right now, and when does each one close?"
+    },
+    {
+      "id": "0436e73b9a5224dcd295",
+      "language": "zh",
+      "question": "读一下 https://example.org/garden/seed-swap，把里面写的种子交换规则整理成三条。"
+    },
+    {
+      "id": "d71192151ef860936103",
+      "language": "ja",
+      "question": "海外の古い植物画を自分で検索したいんだけど、どんな英単語を組み合わせると見つけやすいかな。"
+    },
+    {
+      "id": "132b2a889737dff2cd78",
+      "language": "en",
+      "question": "Could you paint a still of a jellyfish in a glass tide pool, then make a separate, soundless loop where that jellyfish pulses twice?"
+    },
+    {
+      "id": "a96f534285f5c7c71c61",
+      "language": "en",
+      "question": "Please read https://example.org/field-notes/dune-grass and tell me which two observations the author says were unexpected."
+    },
+    {
+      "id": "7f973a0774950d66eab4",
+      "language": "ja",
+      "question": "まずネットでヤマセミの冠羽とくちばしの特徴を調べて、それを踏まえて枝にとまったヤマセミの絵を一枚描いてください。"
+    },
+    {
+      "id": "5319261cbcebd803f86b",
+      "language": "en",
+      "question": "How would I search for old railway maps while filtering out model train shops? Give me a query I can paste in myself."
+    },
+    {
+      "id": "ca3c3e0b084fec7353c1",
+      "language": "ja",
+      "question": "手元の動画、夕方の空が途中から急に暗くなるんだよね。撮り直すならカメラのどの設定を見直せばいい？"
+    },
+    {
+      "id": "7a26cbb32143fe0ddfc1",
+      "language": "ja",
+      "question": "雪の結晶でできたお城の一枚絵と、そのお城の門がゆっくり開く短いアニメを両方作ってもらえる？ 音はなしで、別々に保存できるようにしてね。"
+    },
+    {
+      "id": "639d20151cab6a4d9262",
+      "language": "en",
+      "question": "I’d love a fresh wallpaper for my phone. Can you make one with tall lavender cliffs fading into fog, in chalk pastels?"
+    },
+    {
+      "id": "8d4d4daf732a9a012dc8",
+      "language": "en",
+      "question": "Make me two separate files for a tiny desert observatory. I need a postcard illustration and a silent five-second clip of its dome sliding open under the stars."
+    },
+    {
+      "id": "a070f691f138f17e9477",
+      "language": "zh",
+      "question": "同事说数据库索引就像一张地图。这句话怎么理解？用两三句话讲清楚就行。"
+    },
+    {
+      "id": "8746276c9551cb94891d",
+      "language": "en",
+      "question": "Look online for two open-access collections of pressed seaweed specimens. Please link straight to each collection."
+    },
+    {
+      "id": "857c9b8d87d1331e0e91",
+      "language": "en",
+      "question": "Skip the image and the video. I just need a witty caption for a snail that missed the last train."
+    },
+    {
+      "id": "590c07749562f7cf53f2",
+      "language": "ja",
+      "question": "https://example.org/atelier/kiln-notes を読んで、窯の温度について書かれている部分だけ短くまとめて。"
+    },
+    {
+      "id": "b3d4a8bb52e4fd88c450",
+      "language": "ja",
+      "question": "今月、京都市内で開催中の染織の企画展を教えて。会期の最終日も知りたいです。"
+    },
+    {
+      "id": "776000ff562fca52f80c",
+      "language": "zh",
+      "question": "我想换个方形头像，给我画只抱着蓝色毛线团睡着的橘猫，背景留白就行。"
+    },
+    {
+      "id": "e158b6c1fcb10d395c90",
+      "language": "en",
+      "question": "Just make the 5-second silent video, no thumbnail or separate still. A little red buoy should bob twice in an otherwise empty sea."
+    },
+    {
+      "id": "8df7d4ffc4acdece958c",
+      "language": "en",
+      "question": "What does it mean to take a snapshot of a running database? Explain it in everyday English."
+    },
+    {
+      "id": "bfecbde8d810f687ef5b",
+      "language": "en",
+      "question": "Look up what a luna moth’s hindwings actually look like online, then draw me a botanical-style print of one resting on a birch leaf. Use the shape you found."
+    },
+    {
+      "id": "b976ece3ac2621cdd163",
+      "language": "ja",
+      "question": "雲の上の郵便局を動画にするためのプロンプトを英語で考えて。文章だけで大丈夫。"
+    },
+    {
+      "id": "54c824e5fb2d379ad30c",
+      "language": "ja",
+      "question": "しおりに使いたいので、縦長の絵を描いてくれない？ 夜の竹林にホタルがぽつぽつ光っている感じで。"
+    },
+    {
+      "id": "d8de67a1e36757d4d727",
+      "language": "ja",
+      "question": "画像を作る機能って、縦横の比率も指定できるの？ 今は使い方だけ教えて。"
+    },
+    {
+      "id": "17b31dce784964b5e3cd",
+      "language": "zh",
+      "question": "上网帮我找找，国内哪几家植物园公开了能下载的蕨类图鉴？给我两个出处就行。"
+    },
+    {
+      "id": "c423e969b3a1a7753e23",
+      "language": "zh",
+      "question": "我拍的那段瀑布视频，水花总是白成一片。下次拍摄时怎么调曝光会好些？"
+    },
+    {
+      "id": "4ccc897b903f40f97f23",
+      "language": "en",
+      "question": "Can you draft a one-line image prompt for a bakery on an asteroid? All I need is the wording."
+    },
+    {
+      "id": "ecae03ce874e33cc097f",
+      "language": "zh",
+      "question": "帮我画一张下过雨的石榴，近景，果皮上还有小水珠。只要静态图，别做成视频。"
+    },
+    {
+      "id": "82b0def4b4be0c7ec5a6",
+      "language": "ja",
+      "question": "折り紙のカエルがぴょんと跳ねて、元の場所に戻る動きを3秒のループアニメにして。無音でお願い。"
+    },
+    {
+      "id": "b3174362042a63be742f",
+      "language": "ja",
+      "question": "静止画は要りません。窓ガラスを雨粒がひと筋流れていく、音のない6秒の動画だけ作ってください。"
+    },
+    {
+      "id": "ff1835b8faf5b6c956c1",
+      "language": "zh",
+      "question": "帮我搜一搜有没有介绍古代陶器纹样的中文公开课，挑两门附上网址。"
+    },
+    {
+      "id": "4038fbc041a4ce27f7bc",
+      "language": "zh",
+      "question": "写一段生成视频用的中文提示词，主题是漂浮在云里的茶壶。只回提示词。"
+    },
+    {
+      "id": "d0c67e31c30a4d6ae504",
+      "language": "ja",
+      "question": "金魚が泳ぐ空中庭園をテーマに、ポスターを1枚描いて。それとは別に、同じ庭園を金魚が横切る5秒の無音動画も作ってほしい。"
+    },
+    {
+      "id": "d85c8037f937520651f6",
+      "language": "en",
+      "question": "Can you animate a ribbon of steam curling out of a camping kettle and dissolving into the air? A silent six-second loop would be perfect."
+    },
+    {
+      "id": "a4d56cf8a4115ae98cc1",
+      "language": "zh",
+      "question": "不用搜资料，也别画图，帮我给虚构的月球花店起五个名字。"
+    },
+    {
+      "id": "adea3c584ea10dfa37a0",
+      "language": "zh",
+      "question": "你这里能把一张图片做成动态的吗？我先了解一下功能。"
+    },
+    {
+      "id": "cc128a00b6b6e981a5d6",
+      "language": "ja",
+      "question": "プログラムの処理が「枝分かれする」ってどういう意味？ 図は使わずに、買い物を例に説明して。"
+    },
+    {
+      "id": "be03f117596ee51c949e",
+      "language": "zh",
+      "question": "能不能用薄荷绿的黏土小火车做一套？封面画一张，片头也做个四秒的，让车从蘑菇隧道里开出来。片头不用声音，两个文件分开给我。"
+    },
+    {
+      "id": "cabbbe427739cf947e28",
+      "language": "zh",
+      "question": "我想自己去搜老式木窗的细节图，英文关键词怎么搭配比较准？"
+    },
+    {
+      "id": "452d36cdef756b505177",
+      "language": "en",
+      "question": "Draw a single frame of a clockwork beetle about to take off. Just the still, no animation."
+    },
+    {
+      "id": "f89f9056cef96064958c",
+      "language": "en",
+      "question": "If I ever ask you to make a video from a picture, can I specify the camera angle?"
+    },
+    {
+      "id": "f1235a73db15bc641098",
+      "language": "zh",
+      "question": "先上网查查白鹭和苍鹭的外形区别，再按查到的特征给我画一张左右对照的水彩插图。"
+    },
+    {
+      "id": "8d8c811baa63da3dcf2e",
+      "language": "en",
+      "question": "For the paper orchard, can I get both a new square cover image and a matching 4-second animation? Have the pears unfold like origami in the animation. Keep it silent and send each on its own."
+    },
+    {
+      "id": "f78ff434c3ad1593dc66",
+      "language": "ja",
+      "question": "動画にはしなくていいので、水たまりに映った夕焼けを切り絵風の静止画にしてください。"
+    },
+    {
+      "id": "b71ce5c5827c5b6067d8",
+      "language": "zh",
+      "question": "这周末苏州有哪些对外开放的兰花展？帮我核对下展期和地点。"
+    },
+    {
+      "id": "316b67ab797dcbdecb02",
+      "language": "zh",
+      "question": "让一片枫叶打着旋儿落到青苔上，做成三秒钟的静音动画短片，最后一帧稍微停一下。"
+    },
+    {
+      "id": "8c3e2ef2dfdec652eac3",
+      "language": "ja",
+      "question": "朝顔と風鈴の組み合わせで、暑中見舞い用の絵を描いてください。もう一つ、同じ構図で風鈴の短冊だけが揺れる4秒の映像もお願いします。音は付けないでください。"
+    },
+    {
+      "id": "98c36d3994c2eb2937fc",
+      "language": "en",
+      "question": "My photo of a white vase blends into the pale wall behind it. What could I change about the lighting next time?"
+    }
+  ]
+}

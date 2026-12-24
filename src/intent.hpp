@@ -1,9 +1,12 @@
 // SPDX-License-Identifier: MIT
 #pragma once
 
+#include <cstdint>
+#include <cstring>
 #include <initializer_list>
 #include <string>
 #include <string_view>
+#include <vector>
 
 namespace vey_tools_detail {
 
@@ -22,23 +25,64 @@ struct BuiltinIntents {
         return (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '_';
     }
 
-    // Keep word boundaries for English, and literal phrases for unsegmented
-    // Chinese and Japanese. The caller has already bounded and lowercased text.
-    static bool any(Text s, Group values) {
-        for (auto value : values) {
-            if (value.empty()) continue;
-            for (size_t from = 0; from < s.size();) {
-                auto i = s.find(value, from);
-                if (i == Text::npos) break;
-                auto after = i + value.size();
-                if ((!ascii_word(value.front()) || i == 0 || !ascii_word(s[i - 1])) &&
-                    (!ascii_word(value.back()) || after == s.size() || !ascii_word(s[after])))
-                    return true;
-                from = i + 1;
+    // A single bounded look-up table avoids scanning an entire long prompt
+    // for each phrase. Entries are one-based byte offsets, with zero for end.
+    // A bucket match must also pass the complete text and boundary checks.
+    struct Index {
+        static constexpr size_t buckets = 2048;
+        Text input;
+        std::vector<std::uint16_t> offsets;
+
+        static size_t slot(const char *data) {
+            std::uint32_t head;
+            std::memcpy(&head, data, sizeof(head));
+            head ^= head >> 16;
+            return (head * std::uint32_t{2654435761u}) >> 21;
+        }
+
+        explicit Index(Text s) : input(s) {
+            // Short inputs use a direct scan and require no allocation here.
+            if (s.size() < 128 || s.size() > 4096) return;
+            offsets.resize(buckets + s.size());
+            for (size_t i = 0; i + 4 <= s.size(); ++i) {
+                const size_t h = slot(s.data() + i);
+                offsets[buckets + i] = offsets[h];
+                offsets[h] = static_cast<std::uint16_t>(i + 1);
             }
         }
-        return false;
-    }
+
+        // Keep word boundaries for English, and literal phrases for Chinese
+        // and Japanese. Input is already clipped and lowercased by the caller.
+        bool boundary(size_t at, Text word) const {
+            const auto after = at + word.size();
+            return (!ascii_word(word.front()) || at == 0 || !ascii_word(input[at - 1])) &&
+                   (!ascii_word(word.back()) || after == input.size() || !ascii_word(input[after]));
+        }
+
+        bool any(Group values) const {
+            for (auto word : values) {
+                if (word.empty() || word.size() > input.size()) continue;
+                if (!offsets.empty() && word.size() >= 4) {
+                    size_t position = offsets[slot(word.data())];
+                    while (position != 0) {
+                        const size_t i = position - 1;
+                        if (input.size() - i >= word.size() && boundary(i, word) &&
+                            input.compare(i, word.size(), word) == 0)
+                            return true;
+                        position = offsets[buckets + i];
+                    }
+                } else {
+                    for (size_t from = 0; from < input.size();) {
+                        const size_t i = input.find(word, from);
+                        if (i == Text::npos) break;
+                        if (boundary(i, word)) return true;
+                        from = i + 1;
+                    }
+                }
+            }
+            return false;
+        }
+    };
 
     // A URL can contain e.g. /video/make. Never treat its path as an action.
     static bool remove_links(std::string &s) {
@@ -73,7 +117,8 @@ struct BuiltinIntents {
             if (c != ' ' || (length && s[length - 1] != ' ')) s[length++] = c;
         }
         s.resize(length);
-        auto has = [&](Group words) { return any(s, words); };
+        const Index index(s);
+        auto has = [&](Group words) { return index.any(words); };
 
         if (has({"no tools", "without any tools", "do not use tools", "don't use tools",
                  "不用任何工具", "不要用工具", "不调用工具", "ツールは使わず", "ツールなし"}))

@@ -105,6 +105,10 @@ jobs:
       - name: Run C ABI check
         run: ctest --test-dir consumer-build -C Release --no-tests=error --timeout 30 --output-on-failure
 
+      - name: Recheck the multilingual paired selection panels
+        if: runner.os == 'Linux'
+        run: python3 -IB tests/selection/verify.py ./build/vey_tools_cli
+
       - name: Exercise bounded malformed inputs
         if: runner.os == 'Linux'
         run: python3 tests/stress.py ./build/vey_tools_cli

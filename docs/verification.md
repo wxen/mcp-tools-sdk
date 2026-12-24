@@ -1,5 +1,7 @@
 # Verification record
 
+The [1.1.0 selection checks](../tests/selection/README.md) record the four paired panels, exact failures and indexed path measurements. The earlier measurements below describe the original local tools.
+
 On 2026-12-24 the C++17 library built with Apple Clang 21 and nlohmann/json 3.12.0 on arm64 macOS. A plain C application linked both public headers. Device and simulator arm64 object builds targeted iOS 17. Cross-compilation is separate from execution on a physical device.
 
 ## Contracts

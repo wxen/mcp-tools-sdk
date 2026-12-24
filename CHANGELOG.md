@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 · 2026-12-24 UTC
+
+- Add opt-in local selection for the image, video, web search and link reader built-ins in English, Simplified Chinese and Japanese. Existing callers keep the previous selector and schema shapes.
+- Keep server bindings, disabled entries, explicit pins, caller limits, validation and dispatch authority independent of selection. The MCP client version string now reports 1.1.0.
+- Index longer queries once per selection. Include four frozen test stages, paired outcomes and an executable comparison of the original, linear and indexed paths.
+
 ## 1.0.1 · 2026-12-24 UTC
 
 - Return validated per-page freshness hints for MCP tool lists. Missing or invalid hints yield an immediately stale private result. The client can opt into a shorter lifetime.

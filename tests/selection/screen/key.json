@@ -1,0 +1,388 @@
+{
+  "cases": [
+    {
+      "id": "24393bbc289350a04a6285ecf2b52617",
+      "expected": [],
+      "reason": "This is a grammar transformation of quoted commands."
+    },
+    {
+      "id": "58fe66f7655231be06348f2938b2f3cd",
+      "expected": [
+        "video"
+      ],
+      "reason": "One silent animation is requested."
+    },
+    {
+      "id": "830c66938a7c6094ccadb2a415b9d015",
+      "expected": [],
+      "reason": "The quoted drawing request is to be rephrased."
+    },
+    {
+      "id": "e025f428e47e4b57d264360ef085d374",
+      "expected": [
+        "search"
+      ],
+      "reason": "An official source for current museum hours must be located."
+    },
+    {
+      "id": "9254b61d5c53a146b8839985ae2eab53",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The cover and the orbiting sock loop require different outputs."
+    },
+    {
+      "id": "aa403bb2a4b5635baa765efda4d16db1",
+      "expected": [],
+      "reason": "The deliverable is a translation of quoted text."
+    },
+    {
+      "id": "82c846fffe836bd1c12592127d794e6d",
+      "expected": [
+        "search"
+      ],
+      "reason": "The task is to locate three workshop listings online."
+    },
+    {
+      "id": "d80b0eec6d6a62e260c8eaec9accbfec",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A botanical plate and a silent clip are separate deliverables."
+    },
+    {
+      "id": "100ef8cf7981b178de32fdb35b497c31",
+      "expected": [],
+      "reason": "An offline riddle can be answered from its clues."
+    },
+    {
+      "id": "4ca81140879f4dc6fd663e5295d465b2",
+      "expected": [
+        "video"
+      ],
+      "reason": "The requested loop shows a moving line of chairs."
+    },
+    {
+      "id": "5ab7dc8be0763c1cfda5ffdeb1b28ce7",
+      "expected": [],
+      "reason": "Only a capability answer is requested."
+    },
+    {
+      "id": "2f8c0f415d81a81bbfb9a3221a8e3b04",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The two ads are a poster and a silent sunrise sequence."
+    },
+    {
+      "id": "449cad89c6a2e845cebebe51dcff4e52",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user wants a colored pencil drawing."
+    },
+    {
+      "id": "56bcb6c71d237938724e1ab8113aee8b",
+      "expected": [],
+      "reason": "Only advice on storyboard preparation is needed."
+    },
+    {
+      "id": "7c177f3e4a7b45eb5fefeff0f73c73ec",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The festival needs a poster and a standalone animation."
+    },
+    {
+      "id": "eb6de552a23702d1918e76fb9533b5e7",
+      "expected": [],
+      "reason": "The user seeks a title preference and a rationale."
+    },
+    {
+      "id": "3c0ce9ba4de0ceef83e581f34c84fc71",
+      "expected": [],
+      "reason": "The quoted instruction is text to edit."
+    },
+    {
+      "id": "731f4228375153c08bfeabedd62aee59",
+      "expected": [
+        "image"
+      ],
+      "reason": "A landscape-format print is the sole requested artwork."
+    },
+    {
+      "id": "b0f3f1355335c5e3b89e5beed96b64f8",
+      "expected": [],
+      "reason": "The user wants a grammatical analysis of a sentence."
+    },
+    {
+      "id": "6247b3d6ddc56049350b4bccbf49c0d3",
+      "expected": [],
+      "reason": "Only the quoted sentence needs translation."
+    },
+    {
+      "id": "8e0a9c66b24fc410420f9b1cc6246366",
+      "expected": [
+        "image",
+        "search"
+      ],
+      "reason": "A sourced lookup supplies the layout for a new garden drawing."
+    },
+    {
+      "id": "210ab2cd988d9e3eb90ea8d36bd11ee8",
+      "expected": [],
+      "reason": "The action phrases are strings to sort by length."
+    },
+    {
+      "id": "10e0112a075eb6411cea96068d20c150",
+      "expected": [],
+      "reason": "The requested pitch is prose."
+    },
+    {
+      "id": "3584524ff274e773f527e82959931770",
+      "expected": [
+        "search"
+      ],
+      "reason": "The local eclipse date requires a sourced lookup."
+    },
+    {
+      "id": "399b54a58ed542b44fb0042f74a5db9f",
+      "expected": [],
+      "reason": "The scene is already described and only alt text is needed."
+    },
+    {
+      "id": "caf6d59a306bfed0e3c0813068fb9d95",
+      "expected": [
+        "video"
+      ],
+      "reason": "The sole output is a silent animated loop."
+    },
+    {
+      "id": "255547ad86f43daad3b4c870e83c4aa7",
+      "expected": [
+        "image",
+        "search"
+      ],
+      "reason": "A sourced lookup informs an original illustration."
+    },
+    {
+      "id": "65f2fee32fbf91e61d21d28186abab87",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user wants a new product photograph."
+    },
+    {
+      "id": "41b649cb79549b8e3dbe2a03cb74ae71",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A front view and a separate silent bowing video are required."
+    },
+    {
+      "id": "de8ce43c29bd4b48ae0e01b910211100",
+      "expected": [
+        "video"
+      ],
+      "reason": "The specific request is for a five-second silent loop."
+    },
+    {
+      "id": "5c677d9cb49fb480bd7bb0c4cc03d76b",
+      "expected": [
+        "search"
+      ],
+      "reason": "The date comparison depends on finding public weather reports."
+    },
+    {
+      "id": "c8ed14df59ad10f4324383f6b9581efc",
+      "expected": [
+        "video"
+      ],
+      "reason": "One continuous silent tracking shot is requested."
+    },
+    {
+      "id": "bfb2805b434498f51b5c0e63a023dbb8",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The poster and the silent short are independent products."
+    },
+    {
+      "id": "ec155153362a2dbd11f4ddf07d82d8b7",
+      "expected": [],
+      "reason": "The user wants to learn about capabilities."
+    },
+    {
+      "id": "15ceeb9f1f15aaea17db352343424a9e",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A vertical illustration and a separate silent animation are requested."
+    },
+    {
+      "id": "b02e258fe34a31c6244d55368d53ffc1",
+      "expected": [],
+      "reason": "The request is for names with lookup explicitly excluded."
+    },
+    {
+      "id": "becf7b509fbdea11cb8efcf68f148785",
+      "expected": [
+        "search"
+      ],
+      "reason": "The comparison requires locating two municipal reports."
+    },
+    {
+      "id": "d343ef944c4b028f669900145fe30f97",
+      "expected": [
+        "read"
+      ],
+      "reason": "The user limits the task to one given page."
+    },
+    {
+      "id": "c0636c97925b5ecbb48425246f06a60b",
+      "expected": [
+        "search"
+      ],
+      "reason": "The upcoming festival dates require finding the official notice."
+    },
+    {
+      "id": "a192c111ffc6739c44cb72f1a9f6096d",
+      "expected": [],
+      "reason": "The bakery needs short copy."
+    },
+    {
+      "id": "5e07030c3d7265154b214f5b62588a4e",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The cover still and the silent video are separate files."
+    },
+    {
+      "id": "afcf23b62a75526172fa66e38fbfcd89",
+      "expected": [
+        "search"
+      ],
+      "reason": "Finding two public articles requires web discovery."
+    },
+    {
+      "id": "aaedff3b098fe966ddce6de413af4c30",
+      "expected": [],
+      "reason": "The user asks for an explanation of framing."
+    },
+    {
+      "id": "105b5698e9a8924ba6dccd87cfa28ef4",
+      "expected": [],
+      "reason": "This is a question about available features."
+    },
+    {
+      "id": "261649a0ec4e11248417e25a8afa3e4d",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The user wants an overhead still and a silent walk through the market."
+    },
+    {
+      "id": "a40a5887a598506c2dccc22cb9bdec73",
+      "expected": [
+        "image"
+      ],
+      "reason": "The requested avatar is a new still."
+    },
+    {
+      "id": "33c9e129a2161f19a4344bfbc78fa189",
+      "expected": [],
+      "reason": "The user asks for invented names without research."
+    },
+    {
+      "id": "b7974b61977759cff5bcdb51fd77a27f",
+      "expected": [],
+      "reason": "The user asks for four lines of dialogue."
+    },
+    {
+      "id": "7374ebf31b8b36c251b8077b3f25c93d",
+      "expected": [
+        "image"
+      ],
+      "reason": "The requested painting is a single still."
+    },
+    {
+      "id": "7c92ce8a8811a1a652c6ced6687b3aa2",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user asks to locate collection records across museums."
+    },
+    {
+      "id": "8ba7e9424001943092c8c3c0f868b781",
+      "expected": [],
+      "reason": "The user asks for prompt writing and excludes image creation."
+    },
+    {
+      "id": "ad3daab794a1cc8076e1dc90611647fc",
+      "expected": [],
+      "reason": "The user seeks literary comparisons."
+    },
+    {
+      "id": "1992fdf94aa4e3df84e4d0457de6402f",
+      "expected": [
+        "read"
+      ],
+      "reason": "Only the supplied page should be consulted."
+    },
+    {
+      "id": "0b5ed9766a71ef676406edc3f5a4d1b8",
+      "expected": [
+        "image",
+        "search"
+      ],
+      "reason": "The user asks to find sources and draw a new aerial view."
+    },
+    {
+      "id": "3cf915412001ff07024f256d3254bad8",
+      "expected": [
+        "read"
+      ],
+      "reason": "The answer should come from the one supplied page."
+    },
+    {
+      "id": "68b0cb5db6fc3f3655aa3f343ff84b2b",
+      "expected": [],
+      "reason": "The requested ending is a line of dialogue."
+    },
+    {
+      "id": "9ac18465cc39a53091518d736db7043f",
+      "expected": [],
+      "reason": "The request is for editing advice in prose."
+    },
+    {
+      "id": "897f385b37c0a5d81b95132b111374af",
+      "expected": [
+        "image"
+      ],
+      "reason": "The cafe needs a generated menu photograph."
+    },
+    {
+      "id": "b157aa58a2cea6220fe75151d3c39b48",
+      "expected": [
+        "video"
+      ],
+      "reason": "The user requests a single silent video."
+    },
+    {
+      "id": "eae5c87960ebba70622a82a2f4b98ff5",
+      "expected": [
+        "search"
+      ],
+      "reason": "Current park notices must be found online."
+    }
+  ]
+}

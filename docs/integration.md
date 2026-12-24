@@ -23,6 +23,21 @@ Compile `src/tools.cpp` as C++17 with exceptions. Add `include` and the parent d
 
 Send the returned `tools` array of `{name,description,inputSchema}` objects to the provider adapter. Keep `bindings` locally for dispatch. Each binding is keyed by exposed tool name and records `source`, `name` (original server name), and `index` in the original catalog. `skipped` records invalid or duplicate definitions. `deferred` counts eligible definitions left out. An empty query lists a page in deterministic order. With a query, only relevant or pinned tools are selected unless `fill:true`. The default limit is eight. Each tool may include `source`, `keywords` (a string array), `enabled` and `pinned`. Assign a stable source per server. Host authorization decides what reaches this call. Never accept user preferences such as `pinned` from an untrusted server. A catalog without a source is treated as local. Use `op:"catalog"` for built-in descriptors and add only the functions actually implemented on the device.
 
+### Optional built-in action matching
+
+Add `"builtin_intents": true` to the top-level `select` request after filtering the catalog to the host's enabled and usable actions. Leave it out to preserve the previous ranking. Only four unqualified names are affected. The option uses the first 4,096 UTF-8 bytes of the query and makes no model or network request. Keep `fill` off if a zero score should defer a tool.
+
+| Name | Example input | Intended offer |
+| --- | --- | --- |
+| `image_generate` | “Draw a square landscape.” | Only the still-image operation |
+| `video_generate` | “Create an illustration and a separate silent clip.” | Both available media operations |
+| `web_search` | “Look up the opening hours online.” | Search |
+| `page_read` | “Summarize https://example.org/article” | Read a supplied link |
+
+Entries with a nonempty `source` keep the original ranking. Reserve empty source for trusted host operations. An untrusted server must never choose its own namespace, enabled flag or priority. The host's pins and fill policy still apply. An absent tool is never fabricated. The local rules attempt to handle instructions involving several deliverables, negations, quoted commands, and wording requests. Ambiguous requests can match incorrectly or omit a needed definition. Provide manual controls and present the destination and actual arguments before sending material to a new service. Tool selection cannot enforce a privacy policy, authorize a spend or establish completion.
+
+For packaging, keep `src/intent.hpp` next to `src/tools.cpp`. The exported C header and function signatures are unchanged. See [held-out tests and timings](../tests/selection/README.md).
+
 ## Validate a call
 
 Pass `{"op":"validate","tools":[...],"name":"calendar_list","arguments":{"day":"2026-12-25"}}` with the selected tools. Arguments may also be a JSON string encoding an object. Success returns `name` and the parsed `arguments`. Check `partial` before automatic execution. It marks schema constraints outside the supported subset. Fully validate those in the host or obtain explicit review. This step checks structure, not authorization. Apply the host's per-tool access policy independently. Treat external annotations as hints only.

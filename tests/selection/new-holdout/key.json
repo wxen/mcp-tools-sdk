@@ -1,0 +1,358 @@
+{
+  "cases": [
+    {
+      "id": "8d8c811baa63da3dcf2e",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The cover and the unfolding pear animation must each be created."
+    },
+    {
+      "id": "5319261cbcebd803f86b",
+      "expected": [],
+      "reason": "The user will run the search and only needs a query."
+    },
+    {
+      "id": "b71ce5c5827c5b6067d8",
+      "expected": [
+        "search"
+      ],
+      "reason": "This weekend’s public exhibitions require current listings."
+    },
+    {
+      "id": "0436e73b9a5224dcd295",
+      "expected": [
+        "read"
+      ],
+      "reason": "Summarize the specified page directly without discovering other sources."
+    },
+    {
+      "id": "8d4d4daf732a9a012dc8",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The postcard and the moving dome shot are independent outputs."
+    },
+    {
+      "id": "ecae03ce874e33cc097f",
+      "expected": [
+        "image"
+      ],
+      "reason": "A single close-up picture is requested and video is explicitly excluded."
+    },
+    {
+      "id": "5dd83ca9cfbb3fe1b0ca",
+      "expected": [],
+      "reason": "The user requests fiction and explicitly declines lookup and image generation."
+    },
+    {
+      "id": "a070f691f138f17e9477",
+      "expected": [],
+      "reason": "The map is an analogy for an explanation of indexes."
+    },
+    {
+      "id": "857c9b8d87d1331e0e91",
+      "expected": [],
+      "reason": "Both visual outputs are declined in favor of a caption."
+    },
+    {
+      "id": "adea3c584ea10dfa37a0",
+      "expected": [],
+      "reason": "The user asks about capability without requesting an action."
+    },
+    {
+      "id": "54c824e5fb2d379ad30c",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user requests a tall illustration for a bookmark."
+    },
+    {
+      "id": "d85c8037f937520651f6",
+      "expected": [
+        "video"
+      ],
+      "reason": "The deliverable is a short silent animation of steam."
+    },
+    {
+      "id": "f1235a73db15bc641098",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "Online research about the birds must inform a newly drawn comparison."
+    },
+    {
+      "id": "951610955b982445d7b3",
+      "expected": [
+        "search"
+      ],
+      "reason": "Current exhibition schedules must be checked."
+    },
+    {
+      "id": "4038fbc041a4ce27f7bc",
+      "expected": [],
+      "reason": "The requested output is prompt text only."
+    },
+    {
+      "id": "d71192151ef860936103",
+      "expected": [],
+      "reason": "The user asks for search terms to try personally."
+    },
+    {
+      "id": "7a26cbb32143fe0ddfc1",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The castle artwork and animated gate opening are separate deliverables."
+    },
+    {
+      "id": "be03f117596ee51c949e",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The cover and the moving train intro must be delivered separately."
+    },
+    {
+      "id": "8c3e2ef2dfdec652eac3",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The greeting card illustration and moving wind chime scene are both needed."
+    },
+    {
+      "id": "452d36cdef756b505177",
+      "expected": [
+        "image"
+      ],
+      "reason": "The requested beetle illustration is static despite the implied movement."
+    },
+    {
+      "id": "a4d56cf8a4115ae98cc1",
+      "expected": [],
+      "reason": "The user wants fictional names and rules out research and drawing."
+    },
+    {
+      "id": "bfecbde8d810f687ef5b",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "The print requires both a web lookup and creation of a new illustration."
+    },
+    {
+      "id": "e158b6c1fcb10d395c90",
+      "expected": [
+        "video"
+      ],
+      "reason": "The user requests only a moving shot of a buoy."
+    },
+    {
+      "id": "f89f9056cef96064958c",
+      "expected": [],
+      "reason": "This is a hypothetical question about available controls."
+    },
+    {
+      "id": "ff1835b8faf5b6c956c1",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user asks for a web search for courses with links."
+    },
+    {
+      "id": "590c07749562f7cf53f2",
+      "expected": [
+        "read"
+      ],
+      "reason": "Only the specified page needs to be read and summarized."
+    },
+    {
+      "id": "f78ff434c3ad1593dc66",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user requests just a still in a paper-cut style."
+    },
+    {
+      "id": "b3d4a8bb52e4fd88c450",
+      "expected": [
+        "search"
+      ],
+      "reason": "The exhibition dates depend on current local listings."
+    },
+    {
+      "id": "639d20151cab6a4d9262",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user wants a newly created phone wallpaper."
+    },
+    {
+      "id": "baa4dc2fb5cbe681037b",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user explicitly asks for university resources found online."
+    },
+    {
+      "id": "8746276c9551cb94891d",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user requests online discovery of two collections."
+    },
+    {
+      "id": "776000ff562fca52f80c",
+      "expected": [
+        "image"
+      ],
+      "reason": "The user wants a new square cat avatar."
+    },
+    {
+      "id": "a2bb8846a8782f528fe1",
+      "expected": [
+        "video"
+      ],
+      "reason": "The only deliverable is a silent clip of ice dropping into a drink."
+    },
+    {
+      "id": "2eab0dd4d7af98574968",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "A still night scene and a separate moving lighthouse scene are both requested."
+    },
+    {
+      "id": "7f973a0774950d66eab4",
+      "expected": [
+        "search",
+        "image"
+      ],
+      "reason": "Online research must inform a newly drawn kingfisher."
+    },
+    {
+      "id": "4ccc897b903f40f97f23",
+      "expected": [],
+      "reason": "The user asks for a line of text to use as a prompt."
+    },
+    {
+      "id": "d8de67a1e36757d4d727",
+      "expected": [],
+      "reason": "The user asks how aspect ratio controls work."
+    },
+    {
+      "id": "132b2a889737dff2cd78",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "Both a new painting and a separate pulsing loop are requested."
+    },
+    {
+      "id": "316b67ab797dcbdecb02",
+      "expected": [
+        "video"
+      ],
+      "reason": "The falling leaf and final pause require a short moving visual."
+    },
+    {
+      "id": "82b0def4b4be0c7ec5a6",
+      "expected": [
+        "video"
+      ],
+      "reason": "The jumping paper frog is a short silent loop."
+    },
+    {
+      "id": "83a848cac823b232c4f2",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The illustration and the silent leaf-dragging animation are separate deliverables."
+    },
+    {
+      "id": "17b31dce784964b5e3cd",
+      "expected": [
+        "search"
+      ],
+      "reason": "Finding public fern guides and their sources requires online discovery."
+    },
+    {
+      "id": "98c36d3994c2eb2937fc",
+      "expected": [],
+      "reason": "Lighting advice can be given from the description."
+    },
+    {
+      "id": "ca3c3e0b084fec7353c1",
+      "expected": [],
+      "reason": "The user needs camera advice based on a described recording issue."
+    },
+    {
+      "id": "cabbbe427739cf947e28",
+      "expected": [],
+      "reason": "The user wants search vocabulary to use independently."
+    },
+    {
+      "id": "c423e969b3a1a7753e23",
+      "expected": [],
+      "reason": "The user asks for shooting advice based on a described problem."
+    },
+    {
+      "id": "cc128a00b6b6e981a5d6",
+      "expected": [],
+      "reason": "The user wants a written explanation of branching in code."
+    },
+    {
+      "id": "a96f534285f5c7c71c61",
+      "expected": [
+        "read"
+      ],
+      "reason": "The question is confined to one supplied page."
+    },
+    {
+      "id": "d0c67e31c30a4d6ae504",
+      "expected": [
+        "image",
+        "video"
+      ],
+      "reason": "The user requests a poster and a separate moving garden scene."
+    },
+    {
+      "id": "46e1a8c69c54dd7f698e",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user wants a guide found on the web and a source link."
+    },
+    {
+      "id": "8df7d4ffc4acdece958c",
+      "expected": [],
+      "reason": "Snapshot is a database term in a request for an explanation."
+    },
+    {
+      "id": "b3174362042a63be742f",
+      "expected": [
+        "video"
+      ],
+      "reason": "Only the silent shot of a raindrop is requested."
+    },
+    {
+      "id": "b976ece3ac2621cdd163",
+      "expected": [],
+      "reason": "The user wants English prompt wording only."
+    },
+    {
+      "id": "18c79282553c7d8f1d31",
+      "expected": [
+        "search"
+      ],
+      "reason": "The user asks for an online search for library collections."
+    }
+  ]
+}

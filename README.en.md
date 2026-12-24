@@ -6,6 +6,10 @@ Select a small set of relevant tools, keep a reversible mapping to server names 
 
 ![Select relevant tools, validate input and restore server bindings](assets/flow.en.svg)
 
+## Select related actions
+
+For optional local intent matching, set `builtin_intents` to true on `select`. It can offer image and video tools together or distinguish a web search from reading a supplied link. The host still validates and authorizes every action. [See the three-language tests](tests/selection/README.md).
+
 ## Run a local calculation
 
 ```c

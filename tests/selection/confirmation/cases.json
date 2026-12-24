@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "id": "3008eaa5f9144419bdff2e62",
+      "language": "en",
+      "question": "Find out which wildflowers are in bloom this week at a public garden in Vancouver, BC, then draw me an original postcard of two of them. Tell me where you checked."
+    },
+    {
+      "id": "f17f9587fd93de3395a2edfd",
+      "language": "ja",
+      "question": "今の京都府立植物園で見頃の花を公式の開花情報で調べて、その中から一種類選んで絵はがきを描いてください。花の名前と情報元も添えてね。"
+    },
+    {
+      "id": "9ee4db697d271080e697fee1",
+      "language": "zh",
+      "question": "我想从青岛坐船去黄岛，明天最早一班是几点？麻烦核对下最新的航班安排，有没有停航通知也看看。"
+    },
+    {
+      "id": "0905d35c562ca80b80607501",
+      "language": "ja",
+      "question": "水槽の中を走る小さな路面電車、4秒くらいの無音動画にして。あと、駅で待つエビたちを描いたサムネも別ファイルでお願い。"
+    },
+    {
+      "id": "825f6004d805824f7e9a7837",
+      "language": "zh",
+      "question": "想送朋友一张小刺猬在阳台晒被子的插画，能帮我画一张吗？再单独做个四秒的无声小动画，让被角被风吹起来。"
+    },
+    {
+      "id": "109227a6386a035c6382e2fe",
+      "language": "ja",
+      "question": "風に吹かれて麦わら帽子が坂道を転がっていく様子を、音のない短い動画にしてくれる？ 6秒くらいで。"
+    },
+    {
+      "id": "6359f2a8dc10598f929d91da",
+      "language": "zh",
+      "question": "点开 https://example.org/ 看一下，只把这个页面上那段说明翻成中文，不用跟着链接往下看。"
+    },
+    {
+      "id": "504ea4b63f1bc6c054fec800",
+      "language": "en",
+      "question": "Can you make a four-second silent loop for my desktop? A ring of pebbles slowly turns into a spiral and then settles back."
+    },
+    {
+      "id": "74c91763df443a7ffe47d2e0",
+      "language": "zh",
+      "question": "能让一把小红伞从收起来到撑开，再收回去吗？我想要个三秒钟能一直循环播放的动图。"
+    },
+    {
+      "id": "4bd4bbce6d54510ab2ffa708",
+      "language": "ja",
+      "question": "来週の予定を整理したい。火曜は買い物、木曜は掃除、月曜は洗濯。曜日順に並べてくれる？"
+    },
+    {
+      "id": "dfc5cbdc5f815de4a1fbb13d",
+      "language": "en",
+      "question": "I'd love to see a tiny trolley roll along the rim of a soup bowl and disappear behind a dumpling. Give me that as a six-second movie, no audio."
+    },
+    {
+      "id": "8680267cafcf81377757fd1e",
+      "language": "zh",
+      "question": "“你把视频看完再说”听起来有点冲，帮我改成一句委婉的提醒。"
+    },
+    {
+      "id": "8b6c699a9312b7263a5819f9",
+      "language": "en",
+      "question": "I need two files for a pretend seed shop. One is a square picture of a bean in a tiny raincoat, the other is a silent 3-second clip of it hopping over a puddle. Can you make both?"
+    },
+    {
+      "id": "b8d5d4c47f44f15abecdec91",
+      "language": "zh",
+      "question": "先上网查查成都这两天的天气，再按查到的情况给我画一张熊猫出门的穿搭插画。顺带说下参考的是哪条预报。"
+    },
+    {
+      "id": "0fcd5ec46fa22f7c547b4aef",
+      "language": "ja",
+      "question": "絵はまだ描かないでね。森の郵便屋さんの制服、深緑とからし色ならどっちが木々の中で目立つと思う？"
+    },
+    {
+      "id": "42a1477f370dd58ac021f0bc",
+      "language": "en",
+      "question": "Are there any outdoor ceramics fairs in Portland, Oregon next month? Can you dig up two with posted dates, if there are that many?"
+    },
+    {
+      "id": "6fe182acb1d29369791d1334",
+      "language": "en",
+      "question": "Please open https://example.org/ and copy the heading and the label of the link you see there. Just use that page."
+    },
+    {
+      "id": "6e77a97b67d3bca9d1228ba4",
+      "language": "zh",
+      "question": "想拍个十秒的短片，主角是一颗不想发芽的土豆。给我写三句旁白就好，拍摄我自己来。"
+    },
+    {
+      "id": "6bc064081f353562fe0c7cc1",
+      "language": "zh",
+      "question": "帮我看看这周末杭州有哪些对外开放的手作市集，最好有摊位地图，给我活动原文链接就行。"
+    },
+    {
+      "id": "c7d7b9a5e456de5ee2df749b",
+      "language": "en",
+      "question": "Help me think of three search phrases for finding a used folding easel. I'll do the searching myself."
+    },
+    {
+      "id": "a338255f24afebbfe9568301",
+      "language": "ja",
+      "question": "神戸市立の図書館で今も返却ポストが使えるところを、公式サイトで確認して二つ教えてください。"
+    },
+    {
+      "id": "fd495282d55ab885127831ff",
+      "language": "en",
+      "question": "Make me a short, silent shot of a paper whale gliding through a library. Could you also paint a matching cover for it from above, as its own file?"
+    },
+    {
+      "id": "4a0f20d514fdcc81640be716",
+      "language": "en",
+      "question": "What does it mean when a story opens in the middle of the action? Give me a two-sentence example involving a runaway hat."
+    },
+    {
+      "id": "9c7a9bc0cb6afdbec1dfe256",
+      "language": "zh",
+      "question": "帮我画一张横版的雨后小巷，水洼里倒映着一只橘猫，画面里别放字。"
+    },
+    {
+      "id": "c2a8013e5c8503efc111f9d1",
+      "language": "ja",
+      "question": "庭のすみで切手を集めているカエルを、色鉛筆で描いたような絵にしてほしいな。正方形で一枚お願いします。"
+    },
+    {
+      "id": "2c029c0a4ef84d49f785ef0b",
+      "language": "zh",
+      "question": "做段六秒的无声视频吧，镜头跟着一只蜗牛慢慢爬过一片带露珠的叶子，最后停在叶尖。"
+    },
+    {
+      "id": "9e51226ae62310b35621336f",
+      "language": "zh",
+      "question": "我想把云朵做成面包店的吉祥物。麻烦出两份成品，一张它抱着法棍的头像，还有一个它拍拍身上面粉的三秒循环动图，分开给我。"
+    },
+    {
+      "id": "2b45b9648a80f75ddb5e1a7a",
+      "language": "zh",
+      "question": "我打算画一间漂在湖上的茶室，先别出图，陪我想想窗外放点什么会比较有趣？"
+    },
+    {
+      "id": "651b308ff0ceb28e183c0000",
+      "language": "zh",
+      "question": "南京博物院现在周一还闭馆吗？查一下最近的官方公告，顺便看看下周一有没有例外。"
+    },
+    {
+      "id": "fecd5653e6604138010f50b7",
+      "language": "zh",
+      "question": "如果每张照片占 4 MB，存 250 张一共多少 MB？直接告诉我数字就行。"
+    },
+    {
+      "id": "3c80138e2748381f409d45d4",
+      "language": "ja",
+      "question": "https://example.org/ を開いて、そこに表示される見出しを原文のまま教えて。ほかのページは見なくて大丈夫です。"
+    },
+    {
+      "id": "ad2e35f241ef16a26a8e1bd5",
+      "language": "zh",
+      "question": "不联网，单看这句“每周二至周日开放，周一休息”，星期五算开放日吗？"
+    },
+    {
+      "id": "3fea78fc37009edf73f598ee",
+      "language": "ja",
+      "question": "「写真を送ってくれてありがとう」を、もう少しくだけた言い方にするとどうなる？"
+    },
+    {
+      "id": "d42a8a67cbeb6fc1fa059e56",
+      "language": "ja",
+      "question": "お月さまを磨くロボットで、スマホ用の壁紙を描いてくれる？ それと、磨いたところがキラッと光る3秒のループアニメも別に作って。音はいらないよ。"
+    },
+    {
+      "id": "dc81e05aebdffe758db0b5bb",
+      "language": "en",
+      "question": "No need to look anything up. I have 38 postcards and each page holds six. How many pages do I need?"
+    },
+    {
+      "id": "e58e73b9c737ca912fc02758",
+      "language": "ja",
+      "question": "今度の日曜に高松港から直島の宮浦港へ行きたいんだけど、午前中のフェリーの時刻を最新のダイヤで調べてもらえる？"
+    },
+    {
+      "id": "ddb5f40b48c9499648919550",
+      "language": "en",
+      "question": "I have a picture of a crooked little lighthouse on a sticker. Any ideas for a name that would fit under it? Six letters max."
+    },
+    {
+      "id": "7584a68dd74e69eef4d57fa5",
+      "language": "en",
+      "question": "Draw the view from inside a teacup looking up at a curious moth. Just one black-and-white panel, please."
+    },
+    {
+      "id": "35815e486e6ea8f84da528b4",
+      "language": "en",
+      "question": "Turn 'Read the whole page before clicking the blue button' into a friendlier sentence."
+    },
+    {
+      "id": "657f4230f1b1c981f3b4c37a",
+      "language": "en",
+      "question": "my lock screen needs a change. can you make a tall watercolor of a cable car full of flowers, with lots of blank sky at the top?"
+    },
+    {
+      "id": "3063889f7c6c52ea864f1ded",
+      "language": "ja",
+      "question": "調べ物はしなくていいんだけど、検索するときに似た意味の言葉をいくつか試すのはどうして？"
+    },
+    {
+      "id": "4d6958204ca074b56a57ee11",
+      "language": "ja",
+      "question": "今週末、金沢で朝からやってる古本市ってあるかな。主催者のお知らせを探して、時間と場所を教えて。"
+    },
+    {
+      "id": "3931e3d1af3585f491046792",
+      "language": "zh",
+      "question": "我说的“查一下”是让我同事去查。帮我把“查一下门店营业时间”翻成日语，语气客气些。"
+    },
+    {
+      "id": "422ff8179d15c73aa8da59b0",
+      "language": "zh",
+      "question": "能给我的读书群做个头像吗？一本摊开的书，书页上长着两棵松树，像剪纸那种感觉。"
+    },
+    {
+      "id": "6ea391034d20bd00abdf7eb3",
+      "language": "en",
+      "question": "Could you draw a little night market inside a glass jar? I'd like the drawing on its own, plus a separate five-second loop where the stall lights come on one by one. No sound."
+    },
+    {
+      "id": "26051abd6128962b86c84044",
+      "language": "ja",
+      "question": "自分で動画を撮るので、机の上の消しゴムが主役になるようなオチを三つ考えて。文章だけでいいよ。"
+    },
+    {
+      "id": "2a7320cc93a29da07d581d07",
+      "language": "ja",
+      "question": "星の形のクッキーを焼くキツネを一枚絵にしてほしいです。それとは別に、オーブンを開けるところを音なしの5秒アニメにしてもらえますか？"
+    },
+    {
+      "id": "cd2682ed0615500ed917a775",
+      "language": "ja",
+      "question": "「次のページを開いてください」を英語に訳して。子ども向けの教材に使います。"
+    },
+    {
+      "id": "080691d4f5ab47c548508fa3",
+      "language": "en",
+      "question": "Can you check the latest public timetable for the ferry from Helsinki to Suomenlinna and tell me when the last boat back runs on a Friday?"
+    },
+    {
+      "id": "3b4f85398053e501cee23720",
+      "language": "ja",
+      "question": "便せんの下に入れる小さな挿絵を作ってください。貝殻を一列に並べた、細い青線だけの絵がいいです。"
+    },
+    {
+      "id": "8adb8dee264ec78a24c30108",
+      "language": "zh",
+      "question": "给我做一段五秒的静音小片，几颗玻璃弹珠沿着竹槽滚进水里。封面也帮我另画一张，画水面下往上看的视角。"
+    },
+    {
+      "id": "7a6125a79595515bc414a6f3",
+      "language": "en",
+      "question": "What time does the public reading room at the central library in Rotterdam open this coming Saturday? Please check for any temporary changes and link the source."
+    },
+    {
+      "id": "17c0f16cbe9db26ba6b906bd",
+      "language": "en",
+      "question": "Don't make the clip yet. Could you rewrite this as a clearer direction for the animator? 'The shadow arrives first and the chair comes in late.'"
+    },
+    {
+      "id": "1b16003e6f7a222112db0241",
+      "language": "ja",
+      "question": "待ち受け用に、夜の池でハスの花がゆっくり開いてまた閉じるループを作ってほしい。音なしで一周5秒ぐらい。"
+    }
+  ]
+}
