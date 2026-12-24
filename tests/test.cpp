@@ -204,6 +204,30 @@ static void mcp_replies() {
     CHECK(r["tools"].size() == 1);
     CHECK(!r["tools"].front().contains("pinned") && !r["tools"].front().contains("source"));
     CHECK(r["skipped"].size() == 1 && r["nextCursor"] == "continue");
+    CHECK(r["ttlMs"] == 0 && r["cacheScope"] == "private");
+    auto hinted = q;
+    auto &page = hinted["data"]["result"];
+    page["ttlMs"] = 1250;
+    CHECK(call(hinted)["ttlMs"] == 0);
+    for (const auto scope : {"public", "private"}) {
+        page["cacheScope"] = scope;
+        r = call(hinted);
+        CHECK(r["cacheScope"] == scope && r["ttlMs"] == 1250);
+        CHECK(!r["tools"].front().contains("ttlMs") && !r["tools"].front().contains("cacheScope"));
+    }
+    page["ttlMs"] = 99999999;
+    CHECK(call(hinted)["ttlMs"] == 300000);
+    for (const auto &ttl : J::array({-3, 0, 1.5, true, nullptr, "123", J::array(), J::object()})) {
+        page["ttlMs"] = ttl;
+        r = call(hinted);
+        CHECK(r["ok"] == true && r["ttlMs"] == 0 && r["cacheScope"] == "private");
+    }
+    page["ttlMs"] = 10;
+    page["cacheScope"] = "other";
+    CHECK(call(hinted)["ttlMs"] == 0);
+    page["cacheScope"] = "private";
+    page["resultType"] = "input_required";
+    error(hinted, "interaction_required");
     q["data"]["id"] = 3;
     error(q, "reply");
     q["method"] = "tools/call";

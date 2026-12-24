@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 · 2026-12-24 UTC
+
+- Return validated per-page freshness hints for MCP tool lists. Missing or invalid hints yield an immediately stale private result. The client can opt into a shorter lifetime.
+- Add read-only Linux, macOS and Windows CMake, CTest and C consumer checks with pinned dependencies.
+
 ## 1.0.0 · 2026-12-24 UTC
 
 - Added a transport-independent C++17 SDK with a UTF-8 JSON C interface.
